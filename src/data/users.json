@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "role": "Admin"
+  },
+  {
+    "id": 2,
+    "name": "Maya Patel",
+    "email": "maya.patel@example.com",
+    "role": "User"
+  },
+  {
+    "id": 3,
+    "name": "Rohan Verma",
+    "email": "rohan.verma@example.com",
+    "role": "User"
+  }
+]

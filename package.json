@@ -1,0 +1,20 @@
+{
+  "name": "rsfintech-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js Express API with dummy users JSON.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
